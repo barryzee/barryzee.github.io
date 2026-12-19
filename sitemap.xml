@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://barryzee.github.io/barrys_nonsense_anthology.html</loc>
+       <lastmod>2026-12-19T15:17:01+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://barryzee.github.io/miracles.pdf</loc>
+       <lastmod>2026-12-19T15:17:01+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://barryzee.github.io/Barrys_Nonsense_Anthology.pdf</loc>
+       <lastmod>2026-12-19T15:17:00+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://barryzee.github.io/VisualPuns.pdf</loc>
+       <lastmod>2026-12-19T15:17:01+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+</urlset>
